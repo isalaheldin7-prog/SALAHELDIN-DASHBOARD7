@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Invoice</title>
+<style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#fff;
+    color:#000;
+}
+.invoice{
+    width:800px;
+    margin:auto;
+}
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.header img{
+    height:70px;
+}
+.company{
+    font-size:14px;
+}
+.line{
+    border-bottom:2px solid #000;
+    margin:15px 0;
+}
+.info{
+    display:flex;
+    justify-content:space-between;
+    font-size:14px;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+th,td{
+    border:1px solid #000;
+    padding:8px;
+    text-align:center;
+    font-size:14px;
+}
+.summary{
+    width:40%;
+    margin-left:auto;
+    margin-top:15px;
+}
+.summary td{
+    border:none;
+    font-size:14px;
+}
+.summary .label{
+    text-align:left;
+}
+.summary .value{
+    text-align:right;
+}
+.footer{
+    text-align:right;
+    margin-top:40px;
+    font-size:13px;
+}
+</style>
+</head>
+
+<body>
+<div class="invoice">
+
+    <div class="header">
+        <div class="company">
+            <strong>QATAR GENERAL ELECTRIC & WATER CORPORATION</strong><br>
+            Al Khalifa Street, Doha, Qatar<br>
+            TRN 109753256787
+        </div>
+        <!-- حط اللوقو هنا -->
+        <!-- <img src="logo.png"> -->
+    </div>
+
+    <div class="line"></div>
+
+    <div class="info">
+        <div>
+            <strong>Invoice No:</strong> 00252030<br>
+            <strong>Date:</strong> 2025/02/16
+        </div>
+        <div>
+            <strong>Bill To:</strong><br>
+            HASINA SALEH IDRIS IBRAHEEM<br>
+            Doha, Qatar
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Description</th>
+                <th>Quantity</th>
+                <th>Unit Price</th>
+                <th>Amount</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Collection</td>
+                <td>1</td>
+                <td>QR 900.00</td>
+                <td>QR 900.00</td>
+            </tr>
+            <tr>
+                <td>Collection</td>
+                <td>2</td>
+                <td>QR 400.00</td>
+                <td>QR 800.00</td>
+            </tr>
+            <tr>
+                <td>Collection</td>
+                <td>3</td>
+                <td>QR 350.00</td>
+                <td>QR 1,050.00</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table class="summary">
+        <tr>
+            <td class="label">Subtotal</td>
+            <td class="value">QR 2,750.00</td>
+        </tr>
+        <tr>
+            <td class="label">Tax</td>
+            <td class="value">QR 2,090.00</td>
+        </tr>
+        <tr>
+            <td class="label"><strong>Total</strong></td>
+            <td class="value"><strong>QR 4,840.00</strong></td>
+        </tr>
+    </table>
+
+    <div class="footer">
+        Sincere regards
+    </div>
+
+</div>
+</body>
+</html>
